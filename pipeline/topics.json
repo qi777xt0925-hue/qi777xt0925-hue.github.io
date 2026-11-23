@@ -509,10 +509,12 @@
       "추후납부 신청 조건"
     ],
     "related": {
-      "href": "../index.html",
-      "label": "계산기 전체 목록"
+      "href": "../insurance.html",
+      "label": "4대보험 계산기 (사업주 부담 포함)"
     },
-    "published": null
+    "published": "2026-11-23",
+    "h1": "국민연금 추납하면 연금액이 얼마나 늘어나나",
+    "description": "국민연금 추후납부(추납) 보험료를 실제 금액으로 계산했다. 기준소득월액 300만원·60개월이면 1,710만원. 신청 달에 따라 보험료율이 달라지는 이유, 119개월 상한, 분할납부 이자, 늘어나는 연금액 확인법까지 정리했다."
   },
   {
     "slug": "jabaljeok-toesa-jeongdanghan-iyu-silupgeubyeo",
