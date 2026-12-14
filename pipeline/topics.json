@@ -563,10 +563,12 @@
       "무주택자 주택구입 중간정산"
     ],
     "related": {
-      "href": "../salary.html",
-      "label": "연봉 실수령액 계산기"
+      "href": "../severance.html",
+      "label": "퇴직금 계산기"
     },
-    "published": null
+    "published": "2026-12-14",
+    "h1": "퇴직금 중간정산 받으면 세금 얼마나 떼이나",
+    "description": "퇴직금 중간정산이 허용되는 사유 9가지와 퇴직소득세 계산을 정리했다. 근속 10년에 3,000만원을 받으면 세금은 22만원이고, 나중에 퇴직할 때 합산 정산을 하느냐에 따라 세금이 26만원 넘게 갈린다."
   },
   {
     "slug": "geongangboheom-imeuigyesok-gaip",
